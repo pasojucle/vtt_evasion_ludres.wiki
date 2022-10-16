@@ -23,12 +23,12 @@ Si l'adhérent possède un panier avec au moins un article, le bouton pour accé
 <br>
 L'adhérent peut retrouver l'historique des ses commandes en cours et validées par le menu "mes commandes".<br>
 ![image](https://user-images.githubusercontent.com/54477272/196026576-3b5aac78-4a9f-4297-b240-df250917e125.png)
-
+<br>
 **Note :** La validation de la commande déclenche un mail au club pour notifier une nouvelle commande.
-
+<br>
 Après validation, on affiche un détail de la commande des instructions pour transmettre la commande au club, et un bouton pour télécharger le bon de commande.<br>
 ![image](https://user-images.githubusercontent.com/54477272/196026776-4689fd6a-d1a0-4e1b-b844-e481a31eebcf.png)
-
+<br>
 **Note :** Les instructions afficher sur le détail de la commande et dans le pdf de bon de commande, sont modifiables par admin/paramétrage/paramètres/Email/Message à afficher en pied de la confirmation de commande .
 
 ## Commande en cours
