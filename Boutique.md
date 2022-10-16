@@ -19,12 +19,17 @@ Depuis son panier, il peut modifier la quantité d'un article, ou le supprimer, 
 ![image](https://user-images.githubusercontent.com/54477272/196026038-41d7efe8-10ce-48c7-8a8a-5dfee2f11175.png)
 
 Si l'adhérent possède un panier avec au moins un article, le bouton pour accèder à son pannier est visible dans le menu.<br>
-![image](https://user-images.githubusercontent.com/54477272/196026433-008b877d-4c1b-4a30-8899-db27c1339b68.png)
+![image](https://user-images.githubusercontent.com/54477272/196026692-8c0bb825-7aa6-4347-940f-3f03216fa1f6.png)
 
+L'adhérent peut retrouver l'historique des ses commandes en cours et validées par le menu "mes commandes".<br>
+![image](https://user-images.githubusercontent.com/54477272/196026576-3b5aac78-4a9f-4297-b240-df250917e125.png)
 
 **note :** La validation de la commande déclenche un mail au club pour notifier une nouvelle commande.
-Après validation, on affiche un détail de la commande des instructions pour transmettre la commande au club, et un bouton pour télécharger le bon de commande.
 
+Après validation, on affiche un détail de la commande des instructions pour transmettre la commande au club, et un bouton pour télécharger le bon de commande.<br>
+![image](https://user-images.githubusercontent.com/54477272/196026776-4689fd6a-d1a0-4e1b-b844-e481a31eebcf.png)
+
+**note :** Les instructions afficher sur le détail de la commande et dans le mail de confirmation, sont modifiables par admin/paramètrage/paramètres/Email/Message à afficher en pied de la confirmation de commande .
 
 ## Commande en cours
 A chaque connexion, l'adhérent qui possède un panier non commandé, aura un rappel pour valider son panier.
