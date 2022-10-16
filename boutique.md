@@ -14,5 +14,15 @@ On fait une suppression logique, afin de conserver les liens avec les commandes.
 
 ## Gestion des commandes
 Accès : admin/Commandes - compte administrateur uniquement.<br>
-La liste des commandes peut être filtrée par le statut (En cours, Commandée, Validée, Clôturée, Annulée).
+La liste des commandes peut être filtrée par le statut.
+Actions possibles : visualiser la commande, valider ou clôturer en fonction du statut de la commande, annuler.
 ![image](https://user-images.githubusercontent.com/54477272/196024028-73202f59-37c6-47d0-9f19-1cdc99d1ec71.png)
+
+### Statuts d'une commande
+- En cours : l'adhérent a mis des articles dans son panier.
+- Commandée : l'adhérent à valider son panier, et va remettre au club le bon de commande avec le règlement.
+- Valider : le club est en possession du bon de commande avec le règlement et valide la commande.
+- Clôturer : le club à remis les article à l'adhérent.
+- Annuler : l’adhérent ou le club a annulé la commande.
+
+
