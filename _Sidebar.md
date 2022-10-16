@@ -1,1 +1,1 @@
-# [La boutique](la boutique)
+# [La boutique](La boutique)
