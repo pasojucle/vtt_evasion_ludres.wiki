@@ -38,7 +38,7 @@ Après validation, on affiche un détail de la commande des instructions pour tr
 ## Commande en cours
 A chaque connexion, l'adhérent qui possède un panier non commandé, aura un rappel pour valider son panier.<br><br>
 ![image](https://user-images.githubusercontent.com/54477272/196024732-a5cc5fa0-2723-4c93-9e3c-12c1c9a5035a.png)<br><br>
-🛈 **NOTE :** Le texte de la pop'up est modifiable par admin/paramètrage/paramètres/pop'up/Message du pop'up pour la commande en cours
+🛈 **NOTE :** Le texte de la pop'up est modifiable par admin/paramètrage/paramètres/Messages/Message du pop'up pour la commande en cours
 
 ## Gestion des commandes
 Accès : admin/Commandes - compte administrateur uniquement.<br>
