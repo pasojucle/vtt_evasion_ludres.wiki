@@ -32,7 +32,7 @@ Après validation, on affiche un détail de la commande des instructions pour tr
 ![image](https://user-images.githubusercontent.com/54477272/196026776-4689fd6a-d1a0-4e1b-b844-e481a31eebcf.png)
 <br><br>
 
-🛈 **NOTE :** Les instructions afficher sur le détail de la commande et dans le pdf de bon de commande, sont modifiables par admin/paramétrage/paramètres/Email/Message à afficher en pied de la confirmation de commande .
+🛈 **NOTE :** Les instructions afficher sur le détail de la commande et dans le pdf de bon de commande, sont modifiables par admin/paramétrage/paramètres/Messages/Message à afficher en pied de la confirmation de commande .
 
 
 ## Commande en cours
