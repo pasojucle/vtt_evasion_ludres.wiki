@@ -14,21 +14,21 @@ On fait une suppression logique, afin de conserver les liens avec les commandes.
 
 ## Création de commande
 Un adhérent connecté, peut depuis la boutique, ajouter des articles avec la quantité et la taille désirée au panier.<br>
-![image](https://user-images.githubusercontent.com/54477272/196025327-58bd56fc-c2ef-45dc-9ad1-53eb01940582.png)
+![image](https://user-images.githubusercontent.com/54477272/196025327-58bd56fc-c2ef-45dc-9ad1-53eb01940582.png)<br>
 Depuis son panier, il peut modifier la quantité d'un article, ou le supprimer, et valider la commande ou retourner à la boutique.<br>
 ![image](https://user-images.githubusercontent.com/54477272/196026038-41d7efe8-10ce-48c7-8a8a-5dfee2f11175.png)
-<br>
+<br><br>
 Si l'adhérent possède un panier avec au moins un article, le bouton pour accéder à son panier est visible dans le menu.<br>
 ![image](https://user-images.githubusercontent.com/54477272/196026692-8c0bb825-7aa6-4347-940f-3f03216fa1f6.png)
-<br>
+<br><br>
 L'adhérent peut retrouver l'historique des ses commandes en cours et validées par le menu "mes commandes".<br>
 ![image](https://user-images.githubusercontent.com/54477272/196026576-3b5aac78-4a9f-4297-b240-df250917e125.png)
-<br>
+<br><br>
 **Note :** La validation de la commande déclenche un mail au club pour notifier une nouvelle commande.
-<br>
+<br><br>
 Après validation, on affiche un détail de la commande des instructions pour transmettre la commande au club, et un bouton pour télécharger le bon de commande.<br>
 ![image](https://user-images.githubusercontent.com/54477272/196026776-4689fd6a-d1a0-4e1b-b844-e481a31eebcf.png)
-<br>
+<br><br>
 **Note :** Les instructions afficher sur le détail de la commande et dans le pdf de bon de commande, sont modifiables par admin/paramétrage/paramètres/Email/Message à afficher en pied de la confirmation de commande .
 
 ## Commande en cours
