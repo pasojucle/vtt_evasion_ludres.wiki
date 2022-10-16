@@ -9,8 +9,19 @@ Accès : admin/Boutique - compte administrateur uniquement.<br>
 ![image](https://user-images.githubusercontent.com/54477272/196023654-844480a2-559c-4df8-aa90-4201f09db37e.png)
 
 ### Supprimer un article
-On fait une suppression logique, afin de conserver les liens avec les commandes.
+On fait une suppression logique, afin de conserver les liens avec les commandes.<br>
 ![image](https://user-images.githubusercontent.com/54477272/196023772-f6eb507f-a683-48e5-8cc0-eb6153e95bd1.png)
+
+## Création de commande
+Un adhérent connecté, peut depuis la boutique, ajouter des articles avec la quantité et la taille désirée au panier.<br>
+![image](https://user-images.githubusercontent.com/54477272/196025327-58bd56fc-c2ef-45dc-9ad1-53eb01940582.png)
+
+
+
+## Commande en cours
+A chaque connexion, l'adhérent qui possède un panier non commandé, aura un rappel pour valider son panier.
+![image](https://user-images.githubusercontent.com/54477272/196024732-a5cc5fa0-2723-4c93-9e3c-12c1c9a5035a.png)
+**Note** Le texte de la pop'up est modifiable par admin/paramètrage/paramètres/pop'up/Message du pop'up pour la commande en cours
 
 ## Gestion des commandes
 Accès : admin/Commandes - compte administrateur uniquement.<br>
