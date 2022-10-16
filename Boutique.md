@@ -15,7 +15,15 @@ On fait une suppression logique, afin de conserver les liens avec les commandes.
 ## Création de commande
 Un adhérent connecté, peut depuis la boutique, ajouter des articles avec la quantité et la taille désirée au panier.<br>
 ![image](https://user-images.githubusercontent.com/54477272/196025327-58bd56fc-c2ef-45dc-9ad1-53eb01940582.png)
+Depuis son panier, il peut modifier la quantité d'un article, ou le supprimer, et valider la commande ou retourner à la boutique.<br>
+![image](https://user-images.githubusercontent.com/54477272/196026038-41d7efe8-10ce-48c7-8a8a-5dfee2f11175.png)
 
+Si l'adhérent possède un panier avec au moins un article, le bouton pour accèder à son pannier est visible dans le menu.<br>
+![image](https://user-images.githubusercontent.com/54477272/196026433-008b877d-4c1b-4a30-8899-db27c1339b68.png)
+
+
+**note :** La validation de la commande déclenche un mail au club pour notifier une nouvelle commande.
+Après validation, on affiche un détail de la commande des instructions pour transmettre la commande au club, et un bouton pour télécharger le bon de commande.
 
 
 ## Commande en cours
