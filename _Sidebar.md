@@ -1,3 +1,1 @@
-# [Back-office](Back-office) 
-## [Gestion](Back-office##Gestion) 
-### Inscription
+# [La Boutique](La Boutique) 
